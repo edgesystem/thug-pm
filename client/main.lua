@@ -62,17 +62,7 @@ end
 -- Cria blips e markers para os locais dos armários policiais
 CreateThread(function()
     for _, location in pairs(Config.LockerLocations) do
-        -- Cria o blip para o local do armário policial
-        local blip = AddBlipForCoord(location.coords.x, location.coords.y, location.coords.z)
-        SetBlipSprite(blip, location.blip.sprite)
-        SetBlipDisplay(blip, 4)
-        SetBlipScale(blip, location.blip.scale)
-        SetBlipColour(blip, location.blip.color)
-        SetBlipAsShortRange(blip, true)
-        BeginTextCommandSetBlipName("STRING")
-        AddTextComponentString(location.blip.label)
-        EndTextCommandSetBlipName(blip)
-    end
+    
 end)
 
 -- Thread para verificar proximidade com os armários
